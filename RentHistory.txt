@@ -1,0 +1,42 @@
+Customer: ayush
+Vehicle: i20
+Type: Car
+Days: 60
+Total Bill: ?84000.0
+-----------------------------
+Customer: Ayush 
+Vehicle: Hornet
+Type: Bike
+Days: 90
+Total Bill: ?85500.0
+-----------------------------
+Customer: Ayush
+Vehicle: Xtreme
+Type: Bike
+Days: 10
+Total Bill: ?8500.0
+-----------------------------
+Customer: Rohan
+45612789456123159BeedVehicle: Ninja 300
+Type: Sports Bike
+Days: 2
+Total Bill: 7000.0
+-----------------------------
+Customer: om
+51486215478896523puneVehicle: Dio
+Type: Scooty
+Days: 56
+Total Bill: 21280.0
+-----------------------------
+Customer: om
+849516875421326598puneVehicle: Z900
+Type: Sports Bike
+Days: 56
+Total Bill: 336000.0
+-----------------------------
+Customer: ok
+87451265321654987654punkVehicle: MT-15
+Type: Sports Bike
+Days: 64
+Total Bill: 108800.0
+-----------------------------
